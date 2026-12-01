@@ -62,5 +62,6 @@ public class Loan {
 
     @JsonIgnore
     @OneToMany(mappedBy = "loan")
+    @OrderBy("date ASC")
     private List<PayDate> payDates;
 }
